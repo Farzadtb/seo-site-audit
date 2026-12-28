@@ -1,0 +1,19 @@
+priority,check,severity,page,finding,fix
+1,Broken internal link,high,http://127.0.0.1:8000/,http://127.0.0.1:8000/opening-hours.html answers 404,"Correct the link, or redirect the old address"
+2,Missing title,high,http://127.0.0.1:8000/contact.html,No <title> text,Write a unique title that names the topic of the page
+3,Page blocked from search,high,http://127.0.0.1:8000/wedding-cakes.html,The page carries a noindex rule,Remove noindex if the page should appear in search
+4,Duplicate title,medium,http://127.0.0.1:8000/bread.html,Shared by 2 pages: Our products | Demo Bakery,Give every page its own title
+4,Duplicate title,medium,http://127.0.0.1:8000/cakes.html,Shared by 2 pages: Our products | Demo Bakery,Give every page its own title
+5,Canonical points elsewhere,medium,http://127.0.0.1:8000/shop.html,Canonical is http://127.0.0.1:8000/,Check that this is intended; otherwise point it to the page itself
+6,Images without alt text,medium,http://127.0.0.1:8000/bread.html,/rye.jpg,"Describe the image, or use alt="""" if it is decoration"
+7,Missing main heading,medium,http://127.0.0.1:8000/contact.html,No <h1> text,Add one heading that says what the page is about
+8,Missing meta description,medium,http://127.0.0.1:8000/cakes.html,No description,Summarise the page in one or two sentences
+9,No internal links to the page,medium,http://127.0.0.1:8000/catering.html,Found only in the sitemap,Link to it from a related page
+10,No mobile viewport,medium,http://127.0.0.1:8000/contact.html,No viewport meta tag,"Add width=device-width, initial-scale=1"
+11,Link to a redirect,low,http://127.0.0.1:8000/,http://127.0.0.1:8000/old-shop.html redirects to http://127.0.0.1:8000/shop.html,Link to the final address
+12,Little text,low,http://127.0.0.1:8000/contact.html,7 words,Check whether the page answers the visitor's question
+13,Long title,low,http://127.0.0.1:8000/catering.html,71 characters,Put the main topic in the first 60 characters
+14,No page language,low,http://127.0.0.1:8000/contact.html,No lang attribute on <html>,"Add the language, for example <html lang=""en"">"
+15,No structured data,low,http://127.0.0.1:8000/contact.html,No JSON-LD found,Add schema.org markup where a suitable type exists
+16,Not in the sitemap,low,http://127.0.0.1:8000/shop.html,Page found by links only,Add it to the sitemap
+17,Several main headings,low,http://127.0.0.1:8000/cakes.html,2 <h1> elements,Keep one <h1> and turn the others into <h2>
